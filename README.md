@@ -40,3 +40,7 @@ La build release è firmata con la chiave di debug, così si installa direttamen
 ## Struttura
 
 Tutto il codice è in [`MainActivity.kt`](app/src/main/java/dev/audiotranscriber/MainActivity.kt): nessuna libreria esterna, solo le API di Android.
+
+## Licenza
+
+[MIT](LICENSE)
