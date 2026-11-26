@@ -1,0 +1,20 @@
+# Gradle / Android build
+.gradle/
+.kotlin/
+build/
+app/build/
+.cxx/
+*.apk
+*.aab
+
+# Percorsi locali dell'SDK (specifici di ogni PC)
+local.properties
+
+# IDE
+.idea/
+*.iml
+.DS_Store
+
+# Chiavi di firma
+*.jks
+*.keystore
